@@ -1,0 +1,16 @@
+# Suggested dependencies; not a tested or pinned environment.
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+packaging
+tensorflow
+keras-tuner
+graphviz
+nltk
+datasets
+ipywidgets
+ipython
+jupyter
+tensorboard
